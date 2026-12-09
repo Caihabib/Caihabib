@@ -1,4 +1,8 @@
 <p align="center">
+  <a href="https://caihabib.github.io/Caihabib/"><strong>个人主页：caihabib.github.io/Caihabib/ →</strong></a>
+</p>
+
+<p align="center">
   <img src="./assets/profile-banner.svg" alt="谷思莹个人学术主页横幅" width="100%" />
 </p>
 
