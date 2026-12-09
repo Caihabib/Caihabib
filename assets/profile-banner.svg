@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">谷思莹学术个人主页横幅</title>
+  <desc id="desc">谷思莹，东北大学计算机科学与技术专业本科生，研究多模态感知与强化学习。</desc>
+  <rect width="1200" height="320" fill="#182b38"/>
+  <rect x="24" y="24" width="1152" height="272" fill="none" stroke="#f3f0e9" stroke-opacity="0.16"/>
+  <rect x="24" y="24" width="6" height="272" fill="#8b3f3b"/>
+  <g fill="none" stroke="#f3f0e9" stroke-opacity="0.12">
+    <circle cx="1008" cy="160" r="108"/>
+    <circle cx="1008" cy="160" r="72"/>
+    <path d="M900 160h216M1008 52v216"/>
+  </g>
+  <g fill="#f3f0e9">
+    <circle cx="1008" cy="52" r="4"/>
+    <circle cx="1116" cy="160" r="4"/>
+    <circle cx="900" cy="160" r="4"/>
+    <circle cx="1008" cy="268" r="4"/>
+    <circle cx="1084" cy="84" r="3" fill="#c98e87"/>
+    <circle cx="932" cy="236" r="3" fill="#c98e87"/>
+  </g>
+  <text x="70" y="76" fill="#c98e87" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="4">ACADEMIC PROFILE / 2026</text>
+  <text x="66" y="164" fill="#fbfaf7" font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="64" font-weight="700" letter-spacing="3">谷思莹</text>
+  <text x="70" y="198" fill="#fbfaf7" fill-opacity="0.65" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="6">GUI SIYING</text>
+  <text x="70" y="246" fill="#fbfaf7" font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="24">面向复杂真实环境的多模态感知与智能决策</text>
+  <text x="70" y="276" fill="#fbfaf7" fill-opacity="0.58" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">NORTHEASTERN UNIVERSITY / COMPUTER SCIENCE</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#fbfaf7" fill-opacity="0.68">
+    <text x="900" y="312">MULTIMODAL LEARNING</text>
+    <text x="900" y="29">ROBUST PERCEPTION</text>
+  </g>
+</svg>
