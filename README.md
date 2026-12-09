@@ -168,7 +168,7 @@
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=Caihabib&label=PROFILE+VIEWS&color=8b3f3b&style=flat-square" alt="Profile views">
-  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fcaihabib.github.io%2FCaihabib%2F&count_bg=%238B3F3B&title_bg=%23182B38&title=HOMEPAGE+VIEWS&edge_flat=true" alt="Homepage views">
+  <a href="https://caihabib.github.io/Caihabib/"><img src="https://img.shields.io/badge/HOMEPAGE-VISIT-8B3F3B?style=flat-square&logo=githubpages&logoColor=white" alt="访问个人主页"></a>
 </p>
 
 <p align="center">
